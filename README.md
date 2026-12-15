@@ -8,3 +8,5 @@ The study employs AlphaFold Database models and independent ColabFold prediction
 The final refined structure was selected based on multiple validation metrics, including MolProbity score, Ramachandran favored regions, clash score, and RMSD.
 
 This repository serves as a practical example of computational protein structure modeling and validation for students and researchers in bioinformatics and structural biology.
+
+[![Architecture diagram of abeeraiftikhar/il34-alphafold-galaxyrefine](https://gitdiagram.com/abeeraiftikhar/il34-alphafold-galaxyrefine/diagram.png)](https://gitdiagram.com/abeeraiftikhar/il34-alphafold-galaxyrefine?utm_source=readme&utm_medium=picture)
